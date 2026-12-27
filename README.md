@@ -1,4 +1,4 @@
-# Scratch Learning Projects
+# Learning Projects
 
 A growing collection of projects and SVG artwork for learning AI & programming step by step: games, animations, and small experiments that each introduce one or two new ideas.
 
