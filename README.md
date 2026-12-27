@@ -1,6 +1,6 @@
 # Scratch Learning Projects
 
-A growing collection of Scratch projects and SVG artwork for learning programming step by step: games, animations, and small experiments that each introduce one or two new ideas.
+A growing collection of projects and SVG artwork for learning AI & programming step by step: games, animations, and small experiments that each introduce one or two new ideas.
 
 These files accompany my posts on Substack, where I walk through how each project is built: https://ai4kids.substack.com.
 
@@ -46,7 +46,7 @@ The SVGs open in any browser and can be edited in Inkscape, Figma, or Illustrato
 ## Who this is for
 
 - Kids learning to code, and the parents or teachers helping them
-- Anyone curious about Scratch who prefers learning by building something real
+- Anyone curious who prefers learning by building something real
 
 Each project is small enough to finish in one sitting, and later projects build on ideas from earlier ones.
 
